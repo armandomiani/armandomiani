@@ -1,20 +1,30 @@
-### armandomiani
+### Hi, I'm Armando Miani 👋
 
-I'm a System Engineer with 20-years experience since PHP3 (2002) 😰
+**Engineering Manager & Lead Systems Engineer** with 20+ years of experience building scalable cloud platforms, Kubernetes infrastructure, and distributed backend systems. Based in **Kraków, Poland**, currently leading Google Cloud engineering teams at **EPAM Systems**.
 
-Able to perform Backend, DevOps and Architecture roles. Currently based in Krakow (Poland) and looking forward to contribute at any timezone +-5 hours from me :) Reach me out at https://www.linkedin.com/in/armandomiani/.
+---
 
-### Top technologies
+### 🚀 Open Source & Google Cloud Leadership
 
-| Dev                                                                                                                                	| Data                                                                                                                                	| Cloud                                                                                                                               	|
-|------------------------------------------------------------------------------------------------------------------------------------	|-------------------------------------------------------------------------------------------------------------------------------------	|-------------------------------------------------------------------------------------------------------------------------------------	|
-| ![](https://img.shields.io/static/v1?label=&message=Bash%20Scripting&color=3776AB&logo=Linux&logoColor=FFFFFF&style=for-the-badge) 	| ![](https://img.shields.io/static/v1?label=&message=MySQL&color=F4B400&logo=MySQL&logoColor=FFFFFF&style=for-the-badge)             	| ![](https://img.shields.io/static/v1?label=&message=Google%20Cloud&color=0F9D58&logo=Google%20Cloud&logoColor=FFFFFF&style=for-the-badge) 	|
-| ![](https://img.shields.io/static/v1?label=&message=Python&color=3776AB&logo=Python&logoColor=FFFFFF&style=for-the-badge)          	| ![](https://img.shields.io/static/v1?label=&message=BigQuery&color=F4B400&logo=Google%20Cloud&logoColor=FFFFFF&style=for-the-badge) 	| ![](https://img.shields.io/static/v1?label=&message=Docker&color=0F9D58&logo=Docker&logoColor=FFFFFF&style=for-the-badge)           	|
-| ![](https://img.shields.io/static/v1?label=&message=Flask&color=3776AB&logo=Flask&logoColor=FFFFFF&style=for-the-badge)            	| ![](https://img.shields.io/static/v1?label=&message=Redis&color=F4B400&logo=Linux&logoColor=FFFFFF&style=for-the-badge)             	| ![](https://img.shields.io/static/v1?label=&message=Kubernetes&color=0F9D58&logo=Kubernetes&logoColor=FFFFFF&style=for-the-badge)   	|
-| ![](https://img.shields.io/static/v1?label=&message=PHP&color=3776AB&logo=PHP&logoColor=FFFFFF&style=for-the-badge)                	|                                                                                                                                     	|                                                                                                                                     	|
-| ![](https://img.shields.io/static/v1?label=&message=Laravel&color=3776AB&logo=Laravel&logoColor=FFFFFF&style=for-the-badge)        	|                                                                                                                                     	|                                                                                                                                     	|
+- **[GoogleCloudPlatform/click-to-deploy](https://github.com/GoogleCloudPlatform/click-to-deploy)** — **#1 overall contributor (556 commits, 2019–2025)**  
+  Led engineering delivery of production Kubernetes applications, Docker containers, and VM solutions for Google Cloud Marketplace (Prometheus, Jaeger, Falco, Cert-Manager, Argo Workflows, Airflow, Cassandra, PostgreSQL).
+- **[GoogleCloudSamples/AIHypercomputerSamples](https://github.com/GoogleCloudSamples/AIHypercomputerSamples)** — **#2 overall contributor (106 commits, 2026)**  
+  Built GKE (Standard & Autopilot) reference architectures and CI automation for large-scale LLM training, RL tuning, and distributed inference on GPUs and TPUs (`vLLM`, `MaxText`, `Ray`, `Megatron-Bridge`).
 
-### Contributions 
+---
 
-<img src="https://github-readme-stats.vercel.app/api?username=armandomiani&show_icons=true&count_private=true" alt="armandomiani" />
-<p><img src="https://visitor-badge.glitch.me/badge?page_id=armandomiani.armandomiani" alt="visitors"></p>
+### 🛠️ Core Technologies & Focus Areas
+
+| Domain | Stack & Practices |
+|---|---|
+| **Cloud & Orchestration** | `Google Cloud Platform (GCP)` · `Kubernetes (GKE)` · `Google Distributed Cloud (Air-Gapped)` · `Docker` |
+| **Languages & IaC** | `Go` · `Python` · `Bash` · `Terraform` · `Ansible` · `Packer` |
+| **AI / ML Infrastructure** | `GPUs & TPUs (v6e, v7x)` · `vLLM` · `Ray` · `MaxText` · `Apache Airflow` · `Neo4j` |
+| **Security & CI/CD** | `SBOM & Vulnerability Scanning (Syft / Grype)` · `Supply Chain Security Gates` · `GitHub Actions` |
+| **Leadership** | `Engineering Management` · `Resource Management (25-engineer GCP pool)` · `Technical Interviewing (Python & GCP)` |
+
+---
+
+### 📫 Connect
+
+- **LinkedIn**: [linkedin.com/in/armandomiani](https://www.linkedin.com/in/armandomiani/)
